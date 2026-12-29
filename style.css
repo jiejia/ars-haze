@@ -1,0 +1,21 @@
+/*
+Theme Name:        ARS Haze
+Theme URI:         https://github.com/jiejia/ars-haze
+Author:            jiejia
+Author URI:        https://github.com/jiejia/
+Description:       A light, airy podcast theme: clear white pages with a soft blue, pink and mint haze in the corners, floating rounded cards, frosted pills and black round buttons, plus a matching night mode. With the A Ripple Song plugin it becomes a podcast site (featured episodes, episode archive, topics, chapters, transcript, a site-wide player); without it, it is a plain blog theme.
+Version:           0.1.0
+Requires at least: 6.6
+Tested up to:      7.1
+Requires PHP:      8.2
+License:           GPL-3.0
+License URI:       https://www.gnu.org/licenses/gpl-3.0.html
+Text Domain:       ars-haze
+Domain Path:       /resources/lang
+Tags:              blog, two-columns, left-sidebar, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
+
+ARS Haze WordPress Theme, Copyright 2026 jiejia.
+ARS Haze is distributed under the terms of the GNU GPL v3.
+*/
+
+/* Styles are built from resources/assets/css into public/dist by `npm run build`. */

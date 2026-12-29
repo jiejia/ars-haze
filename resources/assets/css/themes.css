@@ -1,0 +1,87 @@
+/*
+ * daisyUI themes of Haze, switched with <html data-theme>: haze (day, default) and haze-night.
+ * Besides the daisyUI colors, each theme sets the design's own variables:
+ * --page (page background), --haze-1/2/3 (the blue / pink / mint mist in the corners of the viewport),
+ * --mute (secondary text), --line (hairlines), --tile-shadow (floating cards) and --glass (frosted pills).
+ */
+
+:root,
+[data-theme="haze"] {
+  color-scheme: light;
+  --color-base-100: oklch(100% 0 0);
+  --color-base-200: oklch(96.5% 0.004 260);
+  --color-base-300: oklch(91% 0.006 260);
+  --color-base-content: oklch(20% 0.01 270);
+  --color-primary: oklch(19% 0.01 270);
+  --color-primary-content: oklch(100% 0 0);
+  --color-secondary: oklch(67% 0.2 27);
+  --color-secondary-content: oklch(100% 0 0);
+  --color-accent: oklch(74% 0.12 225);
+  --color-accent-content: oklch(20% 0.03 240);
+  --color-neutral: oklch(19% 0.01 270);
+  --color-neutral-content: oklch(100% 0 0);
+  --color-info: oklch(72% 0.13 235);
+  --color-info-content: oklch(20% 0.03 240);
+  --color-success: oklch(72% 0.15 160);
+  --color-success-content: oklch(20% 0.05 160);
+  --color-warning: oklch(82% 0.15 85);
+  --color-warning-content: oklch(25% 0.05 85);
+  --color-error: oklch(62% 0.21 25);
+  --color-error-content: oklch(100% 0 0);
+  --radius-selector: 9999px;
+  --radius-field: 1rem;
+  --radius-box: 1.5rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+  --page: oklch(98.5% 0.003 260);
+  --haze-1: oklch(92% 0.05 228 / 0.75);
+  --haze-2: oklch(93% 0.05 18 / 0.75);
+  --haze-3: oklch(94% 0.05 165 / 0.65);
+  --mute: oklch(52% 0.015 265);
+  --tile-shadow: 0 1px 2px oklch(20% 0.02 270 / 0.04), 0 10px 30px -10px oklch(20% 0.03 270 / 0.12);
+  --glass: oklch(100% 0 0 / 0.82);
+  --line: oklch(20% 0.02 270 / 0.09);
+}
+
+[data-theme="haze-night"] {
+  color-scheme: dark;
+  --color-base-100: oklch(22% 0.008 270);
+  --color-base-200: oklch(27% 0.01 270);
+  --color-base-300: oklch(34% 0.012 270);
+  --color-base-content: oklch(96% 0.004 270);
+  --color-primary: oklch(97% 0.003 270);
+  --color-primary-content: oklch(18% 0.01 270);
+  --color-secondary: oklch(70% 0.19 27);
+  --color-secondary-content: oklch(18% 0.02 27);
+  --color-accent: oklch(76% 0.12 225);
+  --color-accent-content: oklch(20% 0.03 240);
+  --color-neutral: oklch(97% 0.003 270);
+  --color-neutral-content: oklch(18% 0.01 270);
+  --color-info: oklch(74% 0.13 235);
+  --color-info-content: oklch(20% 0.03 240);
+  --color-success: oklch(75% 0.15 160);
+  --color-success-content: oklch(20% 0.05 160);
+  --color-warning: oklch(83% 0.15 85);
+  --color-warning-content: oklch(25% 0.05 85);
+  --color-error: oklch(68% 0.2 25);
+  --color-error-content: oklch(18% 0.02 25);
+  --radius-selector: 9999px;
+  --radius-field: 1rem;
+  --radius-box: 1.5rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+  --page: oklch(16% 0.008 270);
+  --haze-1: oklch(36% 0.09 240 / 0.45);
+  --haze-2: oklch(34% 0.1 12 / 0.4);
+  --haze-3: oklch(33% 0.08 170 / 0.35);
+  --mute: oklch(72% 0.012 270);
+  --tile-shadow: 0 0 0 1px oklch(100% 0 0 / 0.06), 0 14px 34px -12px oklch(0% 0 0 / 0.5);
+  --glass: oklch(22% 0.008 270 / 0.8);
+  --line: oklch(100% 0 0 / 0.1);
+}

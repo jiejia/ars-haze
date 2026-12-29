@@ -1,0 +1,1206 @@
+# Copyright (C) 2026 jiejia
+# This file is distributed under the GPL-3.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: ARS Haze 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/ars-haze\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-29T08:41:27+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: ars-haze\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "ARS Haze"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://github.com/jiejia/ars-haze"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "A light, airy podcast theme: clear white pages with a soft blue, pink and mint haze in the corners, floating rounded cards, frosted pills and black round buttons, plus a matching night mode. With the A Ripple Song plugin it becomes a podcast site (featured episodes, episode archive, topics, chapters, transcript, a site-wide player); without it, it is a plain blog theme."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "jiejia"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://github.com/jiejia/"
+msgstr ""
+
+#: app/Blog/Blog.php:60
+#: app/Setup/LandingSetup.php:189
+#: resources/templates/cards/post-row.php:51
+#: resources/templates/index.php:34
+msgid "Blog"
+msgstr ""
+
+#: app/Branding/Logo.php:39
+msgid "Podcast disc"
+msgstr ""
+
+#: app/Branding/Logo.php:40
+msgid "Sound wave"
+msgstr ""
+
+#: app/Branding/Logo.php:41
+msgid "Ripple"
+msgstr ""
+
+#: app/Branding/Logo.php:42
+msgid "Microphone"
+msgstr ""
+
+#: app/Branding/Logo.php:43
+#: resources/templates/front/hero.php:74
+msgid "Play"
+msgstr ""
+
+#: app/Branding/Logo.php:44
+msgid "Headphones"
+msgstr ""
+
+#: app/Branding/Logo.php:45
+msgid "Speech bubble"
+msgstr ""
+
+#: app/Branding/Logo.php:46
+msgid "Vinyl"
+msgstr ""
+
+#: app/Branding/Logo.php:47
+msgid "Broadcast"
+msgstr ""
+
+#: app/Branding/Logo.php:48
+msgid "Bloom"
+msgstr ""
+
+#: app/Branding/Logo.php:49
+msgid "Spark"
+msgstr ""
+
+#: app/Branding/Logo.php:50
+msgid "Blocks"
+msgstr ""
+
+#: app/Comments/CommentForm.php:35
+msgid "Leave a comment"
+msgstr ""
+
+#: app/Comments/CommentForm.php:39
+msgid "Your e-mail address will not be published. Required fields are marked *"
+msgstr ""
+
+#: app/Comments/CommentForm.php:40
+msgid "Comment"
+msgstr ""
+
+#: app/Comments/CommentForm.php:64
+msgid "Name"
+msgstr ""
+
+#: app/Comments/CommentForm.php:65
+msgid "E-mail"
+msgstr ""
+
+#: app/Comments/CommentForm.php:66
+#: resources/templates/author.php:79
+msgid "Website"
+msgstr ""
+
+#: app/Customizer/Customizer.php:41
+msgid "Logo style"
+msgstr ""
+
+#: app/Customizer/Customizer.php:46
+msgid "Icon + site title"
+msgstr ""
+
+#: app/Customizer/Customizer.php:47
+msgid "Uploaded image"
+msgstr ""
+
+#: app/Customizer/Customizer.php:49
+msgid "With no image uploaded, the icon and site title are shown."
+msgstr ""
+
+#: app/Customizer/Customizer.php:57
+msgid "Logo icon"
+msgstr ""
+
+#: app/Customizer/Customizer.php:85
+msgid "Haze"
+msgstr ""
+
+#: app/Customizer/Customizer.php:89
+msgid "Default color scheme"
+msgstr ""
+
+#: app/Customizer/Customizer.php:91
+msgid "Light (day)"
+msgstr ""
+
+#: app/Customizer/Customizer.php:92
+msgid "Dark (night)"
+msgstr ""
+
+#: app/Customizer/Customizer.php:93
+msgid "Follow the visitor’s system"
+msgstr ""
+
+#: app/Customizer/Customizer.php:95
+msgid "Visitors can still switch with the sun / moon button."
+msgstr ""
+
+#: app/Customizer/Customizer.php:97
+msgid "Footer copyright text"
+msgstr ""
+
+#: app/Customizer/Customizer.php:98
+msgid "Leave empty for “© year site name”."
+msgstr ""
+
+#: app/Navigation/Menu.php:107
+#: app/Setup/LandingSetup.php:175
+#: app/View/Archive.php:90
+msgid "Home"
+msgstr ""
+
+#: app/Navigation/Menu.php:111
+#: resources/templates/cards/episode-row.php:53
+#: resources/templates/index.php:31
+msgid "Podcast"
+msgstr ""
+
+#. translators: %s: search terms.
+#: app/Navigation/Menu.php:117
+#: app/View/Archive.php:24
+#: app/View/Archive.php:93
+#: resources/templates/404.php:25
+#: resources/templates/archive-ars_podcast.php:45
+#: resources/templates/front/grid.php:22
+#: resources/templates/front/list.php:21
+msgid "All episodes"
+msgstr ""
+
+#. translators: %s: episode number.
+#: app/Podcast/Episode.php:60
+#, php-format
+msgid "EP.%s"
+msgstr ""
+
+#: app/Podcast/Podcast.php:172
+#: resources/templates/front/subscribe.php:26
+msgid "RSS feed"
+msgstr ""
+
+#: app/Setup/Assets.php:105
+msgid "Episode"
+msgstr ""
+
+#: app/Setup/Assets.php:106
+msgid "Post"
+msgstr ""
+
+#: app/Setup/Assets.php:107
+#: resources/templates/cards/post-row.php:51
+msgid "Page"
+msgstr ""
+
+#: app/Setup/Assets.php:108
+#: resources/templates/parts/share.php:15
+msgid "Link copied"
+msgstr ""
+
+#: app/Setup/Assets.php:109
+#: resources/templates/cards/episode.php:34
+#: resources/templates/front/hero.php:59
+msgid "Now playing"
+msgstr ""
+
+#: app/Setup/LandingSetup.php:64
+#: app/Setup/ThemeSetup.php:64
+msgid "Header menu"
+msgstr ""
+
+#: app/Setup/LandingSetup.php:109
+msgid "The landing page is now your homepage."
+msgstr ""
+
+#: app/Setup/LandingSetup.php:111
+msgid "View site"
+msgstr ""
+
+#: app/Setup/LandingSetup.php:113
+msgid "Arrange its sections"
+msgstr ""
+
+#: app/Setup/LandingSetup.php:120
+msgid "The landing page could not be created. Please try again, or set it up under Pages and Settings > Reading."
+msgstr ""
+
+#: app/Setup/LandingSetup.php:134
+msgid "Use the ARS Haze landing page as your homepage?"
+msgstr ""
+
+#: app/Setup/LandingSetup.php:139
+msgid "This creates a page named “Home” with the Landing page template and sets it as the homepage under Settings > Reading. Your posts page stays as it is."
+msgstr ""
+
+#: app/Setup/LandingSetup.php:140
+msgid "This creates a page named “Home” with the Landing page template and a page named “Blog” for your posts, and sets them as the homepage and the posts page under Settings > Reading."
+msgstr ""
+
+#: app/Setup/LandingSetup.php:145
+msgid "Create and set as homepage"
+msgstr ""
+
+#: app/Setup/LandingSetup.php:146
+msgid "No, thanks"
+msgstr ""
+
+#: app/Setup/LandingSetup.php:228
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: app/Setup/TemplateLoader.php:70
+msgid "Landing page"
+msgstr ""
+
+#: app/Setup/TemplateLoader.php:71
+msgid "About the show"
+msgstr ""
+
+#: app/Setup/ThemeSetup.php:65
+#: resources/templates/layouts/footer.php:37
+msgid "Footer menu"
+msgstr ""
+
+#. translators: %s: search terms.
+#: app/View/Archive.php:23
+#, php-format
+msgid "Search: %s"
+msgstr ""
+
+#: app/View/Archive.php:26
+#: resources/templates/single.php:44
+#: resources/templates/single.php:45
+msgid "Latest posts"
+msgstr ""
+
+#. translators: Month heading of archive lists, a PHP date format.
+#: app/View/Archive.php:60
+msgctxt "archive month heading"
+msgid "F Y"
+msgstr ""
+
+#: app/View/Archive.php:76
+msgid "Newest"
+msgstr ""
+
+#: app/View/Archive.php:77
+msgid "Oldest"
+msgstr ""
+
+#: app/View/Archive.php:80
+msgid "Shortest"
+msgstr ""
+
+#: app/View/Archive.php:130
+msgid "Previous page"
+msgstr ""
+
+#: app/View/Archive.php:142
+msgid "Next page"
+msgstr ""
+
+#. translators: %s: number of episodes.
+#: app/View/Author.php:65
+#: resources/templates/author.php:44
+#, php-format
+msgctxt "author page summary"
+msgid "%s episode"
+msgid_plural "%s episodes"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of posts.
+#: app/View/Author.php:67
+#: resources/templates/author.php:46
+#: resources/templates/front/topics.php:31
+#: resources/templates/index.php:43
+#: resources/templates/index.php:50
+#: resources/templates/single.php:31
+#, php-format
+msgid "%s post"
+msgid_plural "%s posts"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: minutes.
+#: app/View/Format.php:78
+#, php-format
+msgid "%d min"
+msgid_plural "%d min"
+msgstr[0] ""
+msgstr[1] ""
+
+#: app/Widgets/EpisodeWidget.php:81
+msgid "Popular episodes"
+msgstr ""
+
+#: app/Widgets/EpisodeWidget.php:82
+msgid "Picked episodes"
+msgstr ""
+
+#: app/Widgets/EpisodeWidget.php:128
+#: app/Widgets/ExcerptWidget.php:97
+#: app/Widgets/PeopleWidget.php:58
+#: app/Widgets/TopicsWidget.php:83
+msgid "Title"
+msgstr ""
+
+#: app/Widgets/EpisodeWidget.php:129
+msgid "Episodes"
+msgstr ""
+
+#: app/Widgets/EpisodeWidget.php:130
+#: app/Widgets/HeroWidget.php:128
+#: app/Widgets/RailWidget.php:31
+msgid "Latest episodes"
+msgstr ""
+
+#: app/Widgets/EpisodeWidget.php:131
+msgid "Most played episodes"
+msgstr ""
+
+#: app/Widgets/EpisodeWidget.php:132
+msgid "Specific episodes"
+msgstr ""
+
+#: app/Widgets/EpisodeWidget.php:134
+msgid "Number of episodes"
+msgstr ""
+
+#: app/Widgets/EpisodeWidget.php:135
+msgid "Skip this many episodes first"
+msgstr ""
+
+#: app/Widgets/EpisodeWidget.php:141
+msgid "Pick the specific episodes"
+msgstr ""
+
+#: app/Widgets/EpisodeWidget.php:142
+msgid "Used when \"Episodes\" is set to \"Specific episodes\". They show in the order the list below has, and the numbers above are ignored."
+msgstr ""
+
+#: app/Widgets/EpisodeWidget.php:147
+#: resources/templates/cards/post-row.php:26
+#: resources/templates/cards/post.php:20
+msgid "(no title)"
+msgstr ""
+
+#: app/Widgets/ExcerptWidget.php:27
+msgid "ARS Haze: Transcript Excerpt"
+msgstr ""
+
+#: app/Widgets/ExcerptWidget.php:29
+msgid "The first lines of the newest episode that has a transcript; the current line lights up during playback."
+msgstr ""
+
+#: app/Widgets/ExcerptWidget.php:52
+#: app/Widgets/ExcerptWidget.php:97
+msgid "From this episode"
+msgstr ""
+
+#: app/Widgets/ExcerptWidget.php:98
+msgid "Number of lines"
+msgstr ""
+
+#: app/Widgets/GridWidget.php:18
+msgid "ARS Haze: Episode Grid"
+msgstr ""
+
+#: app/Widgets/GridWidget.php:20
+msgid "Square covers with a play button, four in a row."
+msgstr ""
+
+#: app/Widgets/GridWidget.php:31
+msgid "Past episodes"
+msgstr ""
+
+#: app/Widgets/HeroWidget.php:32
+msgid "ARS Haze: Banners"
+msgstr ""
+
+#: app/Widgets/HeroWidget.php:34
+msgid "A carousel of featured episodes, the latest episodes, or your own images."
+msgstr ""
+
+#: app/Widgets/HeroWidget.php:126
+#: app/Widgets/PeopleWidget.php:59
+msgid "Show"
+msgstr ""
+
+#: app/Widgets/HeroWidget.php:127
+msgid "Featured episodes (the latest three when none is featured)"
+msgstr ""
+
+#: app/Widgets/HeroWidget.php:129
+msgid "Custom banners (image and link)"
+msgstr ""
+
+#: app/Widgets/HeroWidget.php:131
+msgid "Number of latest episodes"
+msgstr ""
+
+#: app/Widgets/HeroWidget.php:134
+msgid "Custom banners"
+msgstr ""
+
+#: app/Widgets/HeroWidget.php:135
+msgid "Used when \"Show\" is set to \"Custom banners\". Slots without an image are skipped."
+msgstr ""
+
+#. translators: %d: banner number.
+#: app/Widgets/HeroWidget.php:138
+#, php-format
+msgid "Banner %d"
+msgstr ""
+
+#: app/Widgets/HeroWidget.php:140
+msgid "Image URL"
+msgstr ""
+
+#: app/Widgets/HeroWidget.php:141
+msgid "Select image"
+msgstr ""
+
+#: app/Widgets/HeroWidget.php:143
+msgid "Link URL"
+msgstr ""
+
+#: app/Widgets/HeroWidget.php:144
+msgid "Alt text"
+msgstr ""
+
+#: app/Widgets/HomeArea.php:64
+msgid "Home Top"
+msgstr ""
+
+#: app/Widgets/HomeArea.php:65
+msgid "The top of the Landing page template. Leave it empty to show the banners, latest episodes, topics, hosts, recent episodes, a transcript excerpt and past episodes."
+msgstr ""
+
+#: app/Widgets/HomeArea.php:110
+msgid "Select banner image"
+msgstr ""
+
+#: app/Widgets/HomeArea.php:110
+msgid "Use this image"
+msgstr ""
+
+#: app/Widgets/ListWidget.php:18
+msgid "ARS Haze: Episode List"
+msgstr ""
+
+#: app/Widgets/ListWidget.php:20
+msgid "Episodes one per row, with cover, title and a play button."
+msgstr ""
+
+#: app/Widgets/ListWidget.php:31
+msgid "Recently updated"
+msgstr ""
+
+#: app/Widgets/PeopleWidget.php:21
+msgid "ARS Haze: Hosts or Guests"
+msgstr ""
+
+#: app/Widgets/PeopleWidget.php:23
+msgid "A card per host or guest, with avatar, name and a line about them."
+msgstr ""
+
+#: app/Widgets/PeopleWidget.php:60
+#: app/Widgets/PeopleWidget.php:69
+#: resources/templates/author.php:62
+#: resources/templates/page-about.php:106
+#: resources/templates/single-ars_podcast.php:104
+msgid "Hosts"
+msgstr ""
+
+#: app/Widgets/PeopleWidget.php:61
+#: app/Widgets/PeopleWidget.php:69
+#: resources/templates/author.php:63
+#: resources/templates/single-ars_podcast.php:105
+msgid "Guests"
+msgstr ""
+
+#: app/Widgets/RailWidget.php:18
+msgid "ARS Haze: Episode Rail"
+msgstr ""
+
+#: app/Widgets/RailWidget.php:20
+msgid "Episode cards in a row that scrolls sideways."
+msgstr ""
+
+#: app/Widgets/RailWidget.php:53
+msgid "Loop: the arrows wrap around at either end"
+msgstr ""
+
+#: app/Widgets/TopicsWidget.php:21
+msgid "ARS Haze: Topics"
+msgstr ""
+
+#: app/Widgets/TopicsWidget.php:23
+msgid "Cards of the most used episode categories, or blog categories on a site without episodes."
+msgstr ""
+
+#: app/Widgets/TopicsWidget.php:39
+#: app/Widgets/TopicsWidget.php:83
+#: resources/templates/archive-ars_podcast.php:52
+#: resources/templates/single-ars_podcast.php:64
+msgid "Topics"
+msgstr ""
+
+#: app/Widgets/TopicsWidget.php:84
+msgid "Number of topics"
+msgstr ""
+
+#: resources/templates/404.php:19
+msgid "Page not found"
+msgstr ""
+
+#: resources/templates/404.php:20
+msgid "This page does not exist or has moved. Try a search, or start from the home page."
+msgstr ""
+
+#: resources/templates/404.php:23
+msgid "Home page"
+msgstr ""
+
+#. translators: %s: number of episodes.
+#: resources/templates/archive-ars_podcast.php:30
+#: resources/templates/front/topics.php:29
+#: resources/templates/single-ars_podcast.php:36
+#, php-format
+msgid "%s episode"
+msgid_plural "%s episodes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: resources/templates/archive-ars_podcast.php:33
+#: resources/templates/index.php:28
+#: resources/templates/index.php:43
+msgid "All"
+msgstr ""
+
+#. translators: %s: a category or a tag.
+#: resources/templates/archive-ars_podcast.php:47
+#, php-format
+msgid "Episodes: %s"
+msgstr ""
+
+#: resources/templates/archive-ars_podcast.php:69
+msgid "No episodes match these filters."
+msgstr ""
+
+#: resources/templates/author.php:23
+msgctxt "author page section"
+msgid "Episodes"
+msgstr ""
+
+#: resources/templates/author.php:24
+msgctxt "author page section"
+msgid "Posts"
+msgstr ""
+
+#: resources/templates/author.php:35
+msgid "Host / guest"
+msgstr ""
+
+#: resources/templates/author.php:36
+#: resources/templates/comments/comment.php:28
+msgid "Host"
+msgstr ""
+
+#: resources/templates/author.php:37
+msgid "Guest"
+msgstr ""
+
+#: resources/templates/author.php:38
+msgid "Author"
+msgstr ""
+
+#: resources/templates/author.php:62
+#: resources/templates/page-about.php:106
+msgid "Authors"
+msgstr ""
+
+#: resources/templates/author.php:110
+#: resources/templates/index.php:102
+msgid "Nothing has been published here yet."
+msgstr ""
+
+#: resources/templates/cards/episode-row.php:79
+#: resources/templates/single-ars_podcast.php:92
+msgid "Favorite"
+msgstr ""
+
+#. translators: %s: episode title.
+#: resources/templates/cards/episode.php:23
+#, php-format
+msgid "Download %s"
+msgstr ""
+
+#: resources/templates/cards/episode.php:33
+#: resources/templates/layouts/footer.php:43
+#: resources/templates/layouts/header.php:103
+msgid "Listen"
+msgstr ""
+
+#. translators: %d: minutes.
+#: resources/templates/cards/post-row.php:31
+#: resources/templates/cards/post.php:32
+#: resources/templates/single.php:68
+#, php-format
+msgid "%d min read"
+msgid_plural "%d min read"
+msgstr[0] ""
+msgstr[1] ""
+
+#: resources/templates/cards/post-row.php:54
+#: resources/templates/cards/post.php:29
+#: resources/templates/front/hero.php:30
+msgid "Featured"
+msgstr ""
+
+#: resources/templates/comments.php:22
+msgid "Listener comments"
+msgstr ""
+
+#: resources/templates/comments.php:22
+msgid "Reader comments"
+msgstr ""
+
+#: resources/templates/comments.php:34
+#: resources/templates/single.php:115
+msgid "Comments are closed."
+msgstr ""
+
+#: resources/templates/comments/comment.php:31
+msgid "Edit"
+msgstr ""
+
+#: resources/templates/comments/comment.php:34
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: resources/templates/episode/chapters.php:18
+msgid "This episode has no chapters."
+msgstr ""
+
+#: resources/templates/episode/chapters.php:33
+msgid "Current chapter"
+msgstr ""
+
+#: resources/templates/episode/transcript.php:22
+msgid "This episode has no transcript."
+msgstr ""
+
+#. translators: %s: timestamp.
+#: resources/templates/episode/transcript.php:46
+#, php-format
+msgid "Play from %s"
+msgstr ""
+
+#: resources/templates/episode/transcript.php:58
+msgid "The transcript is available as a file."
+msgstr ""
+
+#: resources/templates/episode/transcript.php:60
+msgid "Open the transcript file"
+msgstr ""
+
+#: resources/templates/front/heading.php:22
+msgid "See all"
+msgstr ""
+
+#: resources/templates/front/hero.php:24
+msgctxt "home carousel badge"
+msgid "Featured"
+msgstr ""
+
+#: resources/templates/front/hero.php:24
+msgctxt "home carousel badge"
+msgid "Latest"
+msgstr ""
+
+#. translators: 1: slide number, 2: number of slides.
+#: resources/templates/front/hero.php:34
+#: resources/templates/front/hero.php:53
+#, php-format
+msgid "Slide %1$d of %2$d"
+msgstr ""
+
+#: resources/templates/front/hero.php:77
+#: resources/templates/front/hero.php:79
+msgid "Show notes"
+msgstr ""
+
+#: resources/templates/front/hero.php:79
+msgid "Read more"
+msgstr ""
+
+#: resources/templates/front/hero.php:92
+msgid "Choose a slide"
+msgstr ""
+
+#. translators: %d: slide number.
+#: resources/templates/front/hero.php:94
+#, php-format
+msgid "Slide %d"
+msgstr ""
+
+#: resources/templates/front/posts.php:19
+msgid "Recent posts"
+msgstr ""
+
+#: resources/templates/front/posts.php:19
+msgid "All posts"
+msgstr ""
+
+#: resources/templates/front/rail.php:28
+msgid "Scroll left"
+msgstr ""
+
+#: resources/templates/front/rail.php:29
+msgid "Scroll right"
+msgstr ""
+
+#. translators: %s: release schedule, e.g. "Every Thu 21:00".
+#: resources/templates/front/subscribe.php:16
+#, php-format
+msgid "%s, right on time"
+msgstr ""
+
+#. translators: %s: release schedule, e.g. "Every Thu 21:00".
+#: resources/templates/front/subscribe.php:16
+msgid "Subscribe to the feed"
+msgstr ""
+
+#. translators: %s: release schedule, e.g. "Every Thu 21:00".
+#: resources/templates/front/subscribe.php:16
+msgid "Subscribe to the blog"
+msgstr ""
+
+#: resources/templates/front/subscribe.php:18
+msgid "Add the feed to your podcast app and every new episode arrives by itself."
+msgstr ""
+
+#: resources/templates/front/subscribe.php:19
+msgid "Add the feed to your reader and every new post arrives by itself."
+msgstr ""
+
+#: resources/templates/front/subscribe.php:28
+msgid "Copied"
+msgstr ""
+
+#: resources/templates/front/subscribe.php:28
+msgid "Copy"
+msgstr ""
+
+#: resources/templates/index.php:35
+#: resources/templates/index.php:81
+#: resources/templates/index.php:82
+#: resources/templates/layouts/header.php:43
+#: searchform.php:21
+#: searchform.php:26
+#: searchform.php:36
+#: searchform.php:41
+msgid "Search"
+msgstr ""
+
+#. translators: %s: number of results.
+#: resources/templates/index.php:37
+#, php-format
+msgid "%s result"
+msgid_plural "%s results"
+msgstr[0] ""
+msgstr[1] ""
+
+#: resources/templates/index.php:85
+msgid "Type"
+msgstr ""
+
+#: resources/templates/index.php:87
+#: resources/templates/single.php:53
+#: resources/templates/single.php:99
+msgid "Categories"
+msgstr ""
+
+#: resources/templates/index.php:102
+msgid "Nothing matched your search. Try other words."
+msgstr ""
+
+#: resources/templates/layouts/footer.php:43
+#: resources/templates/layouts/header.php:54
+msgid "Follow"
+msgstr ""
+
+#: resources/templates/layouts/header.php:30
+msgid "Skip to content"
+msgstr ""
+
+#: resources/templates/layouts/header.php:37
+#: resources/templates/layouts/header.php:94
+#: resources/templates/layouts/header.php:97
+msgid "Main menu"
+msgstr ""
+
+#: resources/templates/layouts/header.php:43
+msgid "Search ( / )"
+msgstr ""
+
+#: resources/templates/layouts/header.php:45
+msgid "Day mode"
+msgstr ""
+
+#: resources/templates/layouts/header.php:45
+msgid "Night mode"
+msgstr ""
+
+#: resources/templates/layouts/header.php:45
+msgid "Follow system"
+msgstr ""
+
+#: resources/templates/layouts/header.php:45
+msgid "Switch color scheme"
+msgstr ""
+
+#: resources/templates/layouts/header.php:52
+msgid "Subscribe"
+msgstr ""
+
+#: resources/templates/layouts/header.php:54
+msgid "Listen in a podcast app"
+msgstr ""
+
+#: resources/templates/layouts/header.php:61
+msgid "Open menu"
+msgstr ""
+
+#: resources/templates/layouts/header.php:77
+msgid "See all results"
+msgstr ""
+
+#: resources/templates/layouts/header.php:79
+msgid "Nothing found. Press Enter for a full search."
+msgstr ""
+
+#: resources/templates/layouts/header.php:80
+msgid "Type to search"
+msgstr ""
+
+#: resources/templates/layouts/header.php:84
+#: resources/templates/layouts/header.php:93
+#: resources/templates/layouts/header.php:98
+#: resources/templates/parts/sidebar-start.php:22
+#: resources/templates/parts/sidebar-start.php:27
+msgid "Close"
+msgstr ""
+
+#: resources/templates/page-about.php:32
+msgid "episode"
+msgid_plural "episodes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: resources/templates/page-about.php:33
+msgid "topic"
+msgid_plural "topics"
+msgstr[0] ""
+msgstr[1] ""
+
+#: resources/templates/page-about.php:34
+msgid "per episode"
+msgstr ""
+
+#: resources/templates/page-about.php:35
+msgid "play"
+msgid_plural "plays"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: site name.
+#: resources/templates/page-about.php:60
+#, php-format
+msgid "About %s"
+msgstr ""
+
+#: resources/templates/page-about.php:68
+msgid "Start with the latest"
+msgstr ""
+
+#: resources/templates/page-about.php:70
+msgid "Browse all episodes"
+msgstr ""
+
+#: resources/templates/page-about.php:88
+msgid "The show in numbers"
+msgstr ""
+
+#. translators: %s: page title.
+#: resources/templates/page.php:27
+#, php-format
+msgid "Page: %s"
+msgstr ""
+
+#: resources/templates/parts/adjacent.php:22
+msgid "Previous episode"
+msgstr ""
+
+#: resources/templates/parts/adjacent.php:22
+msgid "Previous post"
+msgstr ""
+
+#: resources/templates/parts/adjacent.php:23
+msgid "Next episode"
+msgstr ""
+
+#: resources/templates/parts/adjacent.php:23
+msgid "Next post"
+msgstr ""
+
+#: resources/templates/parts/adjacent.php:26
+msgid "More"
+msgstr ""
+
+#: resources/templates/parts/empty.php:17
+msgid "Clear filters"
+msgstr ""
+
+#: resources/templates/parts/pages-sidebar.php:33
+msgid "Pages"
+msgstr ""
+
+#: resources/templates/parts/pagination.php:19
+msgid "Pagination"
+msgstr ""
+
+#. translators: %d: number of people not shown
+#: resources/templates/parts/people.php:52
+#, php-format
+msgid "%d more person"
+msgid_plural "%d more people"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: episode number, 2: episode title.
+#: resources/templates/parts/play-button.php:28
+#, php-format
+msgid "Play EP.%1$s %2$s"
+msgstr ""
+
+#: resources/templates/parts/play-button.php:37
+#: resources/templates/parts/play-button.php:43
+msgid "Pause"
+msgstr ""
+
+#: resources/templates/parts/play-button.php:42
+msgid "Resume"
+msgstr ""
+
+#: resources/templates/parts/play-button.php:42
+msgid "Play episode"
+msgstr ""
+
+#: resources/templates/parts/share.php:15
+msgid "Copy link"
+msgstr ""
+
+#: resources/templates/parts/sidebar-start.php:20
+msgid "Open sidebar"
+msgstr ""
+
+#: resources/templates/parts/sidebar-start.php:26
+msgid "Sidebar"
+msgstr ""
+
+#: resources/templates/parts/tags.php:27
+#: resources/templates/parts/tags.php:33
+#: resources/templates/parts/tags.php:34
+msgid "Tags"
+msgstr ""
+
+#: resources/templates/parts/title-bar.php:33
+msgid "Sort"
+msgstr ""
+
+#: resources/templates/parts/title-bar.php:42
+msgid "View"
+msgstr ""
+
+#: resources/templates/parts/title-bar.php:43
+msgid "List view"
+msgstr ""
+
+#: resources/templates/parts/title-bar.php:44
+msgid "Grid view"
+msgstr ""
+
+#: resources/templates/single-ars_podcast.php:44
+msgid "Summary"
+msgstr ""
+
+#: resources/templates/single-ars_podcast.php:45
+msgid "Chapters"
+msgstr ""
+
+#: resources/templates/single-ars_podcast.php:46
+msgid "Transcript"
+msgstr ""
+
+#: resources/templates/single-ars_podcast.php:52
+#: resources/templates/single-ars_podcast.php:53
+msgid "More episodes"
+msgstr ""
+
+#: resources/templates/single-ars_podcast.php:61
+msgid "No other episodes yet."
+msgstr ""
+
+#: resources/templates/single-ars_podcast.php:64
+msgid "No topics yet."
+msgstr ""
+
+#. translators: %s: episode number.
+#: resources/templates/single-ars_podcast.php:70
+#, php-format
+msgid "EP.%s cover"
+msgstr ""
+
+#. translators: %s: play count.
+#: resources/templates/single-ars_podcast.php:80
+#, php-format
+msgid "%s play"
+msgid_plural "%s plays"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: play count.
+#: resources/templates/single-ars_podcast.php:80
+#, php-format
+msgid "%s plays"
+msgstr ""
+
+#: resources/templates/single-ars_podcast.php:95
+msgid "Download audio"
+msgstr ""
+
+#: resources/templates/single-ars_podcast.php:119
+msgid "This episode has no summary yet."
+msgstr ""
+
+#: resources/templates/single-ars_podcast.php:127
+msgid "This is the newest episode"
+msgstr ""
+
+#: resources/templates/single-ars_podcast.php:127
+msgid "This is the first episode"
+msgstr ""
+
+#: resources/templates/single.php:109
+msgid "This is the newest post"
+msgstr ""
+
+#: resources/templates/single.php:109
+msgid "This is the first post"
+msgstr ""
+
+#: searchform.php:27
+msgid "Search episodes and posts…"
+msgstr ""
+
+#: searchform.php:27
+msgid "Search posts…"
+msgstr ""
+
+#: searchform.php:37
+msgid "Search episodes and posts"
+msgstr ""
+
+#: searchform.php:37
+msgid "Search posts"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Card"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ink"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Coral"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Sky"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra large"
+msgstr ""

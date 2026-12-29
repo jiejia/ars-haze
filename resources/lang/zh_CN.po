@@ -1,0 +1,1194 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ARS Haze 0.5.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/ars-haze\n"
+"Last-Translator: jiejia\n"
+"Language-Team: Chinese (China)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-04T23:44:44+00:00\n"
+"PO-Revision-Date: 2026-11-05 12:00+0800\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: ars-haze\n"
+
+#: app/Customizer/Customizer.php:85
+msgid "Haze"
+msgstr "Haze"
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://github.com/jiejia/ars-haze"
+msgstr "https://github.com/jiejia/ars-haze"
+
+#. Author of the theme
+#: style.css
+msgid "jiejia"
+msgstr "jiejia"
+
+#. Author URI of the theme
+#: style.css
+msgid "https://github.com/jiejia/"
+msgstr "https://github.com/jiejia/"
+
+#: app/Blog/Blog.php:60
+#: app/Setup/LandingSetup.php:189
+#: resources/templates/cards/post-row.php:51
+#: resources/templates/index.php:34
+msgid "Blog"
+msgstr "博客"
+
+#: app/Comments/CommentForm.php:35
+msgid "Leave a comment"
+msgstr "发表留言"
+
+#: app/Comments/CommentForm.php:39
+msgid "Your e-mail address will not be published. Required fields are marked *"
+msgstr "邮箱不会公开。必填项已用 * 标注。"
+
+#: app/Comments/CommentForm.php:40
+msgid "Comment"
+msgstr "留言"
+
+#: app/Comments/CommentForm.php:64
+msgid "Name"
+msgstr "昵称"
+
+#: app/Comments/CommentForm.php:65
+msgid "E-mail"
+msgstr "邮箱"
+
+#: app/Comments/CommentForm.php:66
+#: resources/templates/author.php:79
+msgid "Website"
+msgstr "网站"
+
+#: app/Customizer/Customizer.php:89
+msgid "Default color scheme"
+msgstr "默认配色"
+
+#: app/Customizer/Customizer.php:91
+msgid "Light (day)"
+msgstr "日间（浅色）"
+
+#: app/Customizer/Customizer.php:92
+msgid "Dark (night)"
+msgstr "夜间（深色）"
+
+#: app/Customizer/Customizer.php:93
+msgid "Follow the visitor’s system"
+msgstr "跟随访客系统设置"
+
+#: app/Customizer/Customizer.php:95
+msgid "Visitors can still switch with the sun / moon button."
+msgstr "访客仍可通过太阳 / 月亮按钮切换。"
+
+#: app/Customizer/Customizer.php:97
+msgid "Footer copyright text"
+msgstr "页脚版权文字"
+
+#: app/Customizer/Customizer.php:98
+msgid "Leave empty for “© year site name”."
+msgstr "留空则显示“© 年份 站点名称”。"
+
+#: app/Navigation/Menu.php:107
+#: app/Setup/LandingSetup.php:175
+#: app/View/Archive.php:90
+msgid "Home"
+msgstr "首页"
+
+#: app/Navigation/Menu.php:111
+#: resources/templates/cards/episode-row.php:53
+#: resources/templates/index.php:31
+msgid "Podcast"
+msgstr "播客"
+
+#. translators: %s: search terms.
+#: app/Navigation/Menu.php:117
+#: app/View/Archive.php:24
+#: app/View/Archive.php:93
+#: resources/templates/404.php:25
+#: resources/templates/archive-ars_podcast.php:45
+#: resources/templates/front/grid.php:22
+#: resources/templates/front/list.php:21
+msgid "All episodes"
+msgstr "全部节目"
+
+#: app/Podcast/Podcast.php:172
+#: resources/templates/front/subscribe.php:26
+msgid "RSS feed"
+msgstr "RSS 订阅源"
+
+#: app/Setup/Assets.php:105
+msgid "Episode"
+msgstr "节目"
+
+#: app/Setup/Assets.php:106
+msgid "Post"
+msgstr "文章"
+
+#: app/Setup/Assets.php:107
+#: resources/templates/cards/post-row.php:51
+msgid "Page"
+msgstr "页面"
+
+#: app/Setup/Assets.php:108
+#: resources/templates/parts/share.php:15
+msgid "Link copied"
+msgstr "链接已复制"
+
+#: app/Setup/Assets.php:109
+#: resources/templates/cards/episode.php:34
+#: resources/templates/front/hero.php:59
+msgid "Now playing"
+msgstr "正在播放"
+
+#: app/Setup/LandingSetup.php:64
+#: app/Setup/ThemeSetup.php:64
+msgid "Header menu"
+msgstr "页头菜单"
+
+#: app/Setup/ThemeSetup.php:65
+#: resources/templates/layouts/footer.php:37
+msgid "Footer menu"
+msgstr "页脚菜单"
+
+#. translators: %s: search terms.
+#: app/View/Archive.php:23
+#, php-format
+msgid "Search: %s"
+msgstr "搜索：%s"
+
+#: app/View/Archive.php:26
+#: resources/templates/single.php:44
+#: resources/templates/single.php:45
+msgid "Latest posts"
+msgstr "最新文章"
+
+#. translators: Month heading of archive lists, a PHP date format.
+#: app/View/Archive.php:60
+msgctxt "archive month heading"
+msgid "F Y"
+msgstr "Y 年 n 月"
+
+#: app/View/Archive.php:76
+msgid "Newest"
+msgstr "最新"
+
+#: app/View/Archive.php:77
+msgid "Oldest"
+msgstr "最早"
+
+#: app/View/Archive.php:80
+msgid "Shortest"
+msgstr "最短"
+
+#: app/View/Archive.php:130
+msgid "Previous page"
+msgstr "上一页"
+
+#: app/View/Archive.php:142
+msgid "Next page"
+msgstr "下一页"
+
+#. translators: %s: number of episodes.
+#: app/View/Author.php:65
+#: resources/templates/author.php:44
+#, php-format
+msgctxt "author page summary"
+msgid "%s episode"
+msgid_plural "%s episodes"
+msgstr[0] "%s 期节目"
+
+#. translators: %s: number of posts.
+#: app/View/Author.php:67
+#: resources/templates/author.php:46
+#: resources/templates/front/topics.php:31
+#: resources/templates/index.php:43
+#: resources/templates/index.php:50
+#: resources/templates/single.php:31
+#, php-format
+msgid "%s post"
+msgid_plural "%s posts"
+msgstr[0] "%s 篇文章"
+
+#. translators: %d: minutes.
+#: app/View/Format.php:78
+#, php-format
+msgid "%d min"
+msgid_plural "%d min"
+msgstr[0] "%d 分钟"
+
+#: resources/templates/404.php:19
+msgid "Page not found"
+msgstr "页面不见了"
+
+#: resources/templates/404.php:20
+msgid "This page does not exist or has moved. Try a search, or start from the home page."
+msgstr "这个页面不存在或已经移走。试试搜索，或者从首页开始。"
+
+#: resources/templates/404.php:23
+msgid "Home page"
+msgstr "回到首页"
+
+#. translators: %s: number of episodes.
+#: resources/templates/archive-ars_podcast.php:30
+#: resources/templates/front/topics.php:29
+#: resources/templates/single-ars_podcast.php:36
+#, php-format
+msgid "%s episode"
+msgid_plural "%s episodes"
+msgstr[0] "共 %s 期"
+
+#: resources/templates/archive-ars_podcast.php:33
+#: resources/templates/index.php:28
+#: resources/templates/index.php:43
+msgid "All"
+msgstr "全部"
+
+#. translators: %s: a category or a tag.
+#: resources/templates/archive-ars_podcast.php:47
+#, php-format
+msgid "Episodes: %s"
+msgstr "节目归档：%s"
+
+#: app/Widgets/TopicsWidget.php:39
+#: app/Widgets/TopicsWidget.php:83
+#: resources/templates/archive-ars_podcast.php:52
+#: resources/templates/single-ars_podcast.php:64
+msgid "Topics"
+msgstr "栏目"
+
+#: resources/templates/archive-ars_podcast.php:69
+msgid "No episodes match these filters."
+msgstr "没有符合条件的节目"
+
+#: resources/templates/author.php:23
+msgctxt "author page section"
+msgid "Episodes"
+msgstr "参与的节目"
+
+#: resources/templates/author.php:24
+msgctxt "author page section"
+msgid "Posts"
+msgstr "文章"
+
+#: resources/templates/author.php:35
+msgid "Host / guest"
+msgstr "主播 / 嘉宾"
+
+#: resources/templates/author.php:36
+#: resources/templates/comments/comment.php:28
+msgid "Host"
+msgstr "主播"
+
+#: resources/templates/author.php:37
+msgid "Guest"
+msgstr "嘉宾"
+
+#: resources/templates/author.php:38
+msgid "Author"
+msgstr "作者"
+
+#: app/Widgets/PeopleWidget.php:60
+#: app/Widgets/PeopleWidget.php:69
+#: resources/templates/author.php:62
+#: resources/templates/page-about.php:106
+#: resources/templates/single-ars_podcast.php:104
+msgid "Hosts"
+msgstr "主播"
+
+#: resources/templates/author.php:62
+#: resources/templates/page-about.php:106
+msgid "Authors"
+msgstr "作者"
+
+#: resources/templates/author.php:110
+#: resources/templates/index.php:102
+msgid "Nothing has been published here yet."
+msgstr "这里还没有发布内容。"
+
+#: resources/templates/cards/episode-row.php:79
+#: resources/templates/single-ars_podcast.php:92
+msgid "Favorite"
+msgstr "收藏"
+
+#: resources/templates/cards/episode.php:33
+#: resources/templates/layouts/footer.php:43
+#: resources/templates/layouts/header.php:103
+msgid "Listen"
+msgstr "收听"
+
+#: app/Widgets/EpisodeWidget.php:147
+#: resources/templates/cards/post-row.php:26
+#: resources/templates/cards/post.php:20
+msgid "(no title)"
+msgstr "（无标题）"
+
+#. translators: %d: minutes.
+#: resources/templates/cards/post-row.php:31
+#: resources/templates/cards/post.php:32
+#: resources/templates/single.php:68
+#, php-format
+msgid "%d min read"
+msgid_plural "%d min read"
+msgstr[0] "阅读 %d 分钟"
+
+#: resources/templates/cards/post-row.php:54
+#: resources/templates/cards/post.php:29
+#: resources/templates/front/hero.php:30
+msgid "Featured"
+msgstr "置顶"
+
+#: resources/templates/comments.php:22
+msgid "Listener comments"
+msgstr "听众留言"
+
+#: resources/templates/comments.php:22
+msgid "Reader comments"
+msgstr "读者留言"
+
+#: resources/templates/comments.php:34
+#: resources/templates/single.php:115
+msgid "Comments are closed."
+msgstr "留言已关闭。"
+
+#: resources/templates/comments/comment.php:34
+msgid "Your comment is awaiting moderation."
+msgstr "你的留言正在等待审核。"
+
+#: resources/templates/episode/chapters.php:18
+msgid "This episode has no chapters."
+msgstr "本期暂无时间轴。"
+
+#: resources/templates/episode/chapters.php:33
+msgid "Current chapter"
+msgstr "当前章节"
+
+#: resources/templates/episode/transcript.php:22
+msgid "This episode has no transcript."
+msgstr "本期暂无文字稿。"
+
+#. translators: %s: timestamp.
+#: resources/templates/episode/transcript.php:46
+#, php-format
+msgid "Play from %s"
+msgstr "从 %s 开始播放"
+
+#: resources/templates/episode/transcript.php:58
+msgid "The transcript is available as a file."
+msgstr "文字稿以文件形式提供。"
+
+#: resources/templates/episode/transcript.php:60
+msgid "Open the transcript file"
+msgstr "打开文字稿文件"
+
+#: resources/templates/front/hero.php:24
+msgctxt "home carousel badge"
+msgid "Featured"
+msgstr "精选"
+
+#: resources/templates/front/hero.php:24
+msgctxt "home carousel badge"
+msgid "Latest"
+msgstr "最新"
+
+#. translators: 1: slide number, 2: number of slides.
+#: resources/templates/front/hero.php:34
+#: resources/templates/front/hero.php:53
+#, php-format
+msgid "Slide %1$d of %2$d"
+msgstr "第 %1$d 张，共 %2$d 张"
+
+#: resources/templates/parts/play-button.php:42
+msgid "Play episode"
+msgstr "播放本期"
+
+#: resources/templates/front/hero.php:77
+#: resources/templates/front/hero.php:79
+msgid "Show notes"
+msgstr "节目笔记"
+
+#: resources/templates/front/hero.php:79
+msgid "Read more"
+msgstr "阅读全文"
+
+#: resources/templates/front/hero.php:92
+msgid "Choose a slide"
+msgstr "切换精选"
+
+#. translators: %d: slide number.
+#: resources/templates/front/hero.php:94
+#, php-format
+msgid "Slide %d"
+msgstr "第 %d 张"
+
+#: resources/templates/front/rail.php:28
+msgid "Scroll left"
+msgstr "向左滚动"
+
+#: resources/templates/front/rail.php:29
+msgid "Scroll right"
+msgstr "向右滚动"
+
+#: resources/templates/page-about.php:32
+msgid "episode"
+msgid_plural "episodes"
+msgstr[0] "期节目"
+
+#: resources/templates/front/posts.php:19
+msgid "All posts"
+msgstr "全部文章"
+
+#: resources/templates/front/subscribe.php:18
+msgid "Add the feed to your podcast app and every new episode arrives by itself."
+msgstr "把订阅地址加到你的播客 App，新一期会自动送到。"
+
+#. translators: %s: release schedule, e.g. "Every Thu 21:00".
+#: resources/templates/front/subscribe.php:16
+#, php-format
+msgid "%s, right on time"
+msgstr "%s，准时更新"
+
+#. translators: %s: release schedule, e.g. "Every Thu 21:00".
+#: resources/templates/front/subscribe.php:16
+msgid "Subscribe to the feed"
+msgstr "订阅节目"
+
+#: resources/templates/layouts/header.php:52
+msgid "Subscribe"
+msgstr "订阅"
+
+#: resources/templates/front/subscribe.php:28
+msgid "Copied"
+msgstr "已复制"
+
+#: resources/templates/front/subscribe.php:28
+msgid "Copy"
+msgstr "复制"
+
+#: resources/templates/index.php:35
+#: resources/templates/index.php:81
+#: resources/templates/index.php:82
+#: resources/templates/layouts/header.php:43
+#: searchform.php:21
+#: searchform.php:26
+#: searchform.php:36
+#: searchform.php:41
+msgid "Search"
+msgstr "搜索"
+
+#. translators: %s: number of results.
+#: resources/templates/index.php:37
+#, php-format
+msgid "%s result"
+msgid_plural "%s results"
+msgstr[0] "共 %s 条结果"
+
+#: resources/templates/index.php:85
+msgid "Type"
+msgstr "类型"
+
+#: resources/templates/index.php:87
+#: resources/templates/single.php:53
+#: resources/templates/single.php:99
+msgid "Categories"
+msgstr "分类"
+
+#: resources/templates/index.php:102
+msgid "Nothing matched your search. Try other words."
+msgstr "没有找到相关内容，换个关键词试试。"
+
+#: resources/templates/layouts/footer.php:43
+#: resources/templates/layouts/header.php:54
+msgid "Follow"
+msgstr "关注"
+
+#: resources/templates/layouts/header.php:45
+msgid "Night mode"
+msgstr "夜间模式"
+
+#: resources/templates/layouts/header.php:30
+msgid "Skip to content"
+msgstr "跳到正文"
+
+#: resources/templates/layouts/header.php:37
+#: resources/templates/layouts/header.php:94
+#: resources/templates/layouts/header.php:97
+msgid "Main menu"
+msgstr "主导航"
+
+#: resources/templates/layouts/header.php:45
+msgid "Switch color scheme"
+msgstr "切换配色"
+
+#: resources/templates/layouts/header.php:54
+msgid "Listen in a podcast app"
+msgstr "在播客应用中收听"
+
+#: resources/templates/layouts/header.php:61
+msgid "Open menu"
+msgstr "打开菜单"
+
+#: searchform.php:27
+msgid "Search episodes and posts…"
+msgstr "搜索节目和文章…"
+
+#: searchform.php:27
+msgid "Search posts…"
+msgstr "搜索文章…"
+
+#: resources/templates/layouts/header.php:77
+msgid "See all results"
+msgstr "查看全部结果"
+
+#: resources/templates/layouts/header.php:79
+msgid "Nothing found. Press Enter for a full search."
+msgstr "没有找到，按回车查看完整搜索结果。"
+
+#: resources/templates/layouts/header.php:80
+msgid "Type to search"
+msgstr "输入关键词开始搜索"
+
+#: resources/templates/layouts/header.php:84
+#: resources/templates/layouts/header.php:93
+#: resources/templates/layouts/header.php:98
+#: resources/templates/parts/sidebar-start.php:22
+#: resources/templates/parts/sidebar-start.php:27
+msgid "Close"
+msgstr "关闭"
+
+#: resources/templates/page-about.php:33
+msgid "topic"
+msgid_plural "topics"
+msgstr[0] "个栏目"
+
+#: resources/templates/page-about.php:34
+msgid "per episode"
+msgstr "每期时长"
+
+#: resources/templates/page-about.php:35
+msgid "play"
+msgid_plural "plays"
+msgstr[0] "次收听"
+
+#. translators: %s: site name.
+#: resources/templates/page-about.php:60
+#, php-format
+msgid "About %s"
+msgstr "关于%s"
+
+#: resources/templates/page-about.php:68
+msgid "Start with the latest"
+msgstr "从最新一期听起"
+
+#: resources/templates/page-about.php:70
+msgid "Browse all episodes"
+msgstr "浏览全部节目"
+
+#: resources/templates/page-about.php:88
+msgid "The show in numbers"
+msgstr "节目数据"
+
+#. translators: %s: page title.
+#: resources/templates/page.php:27
+#, php-format
+msgid "Page: %s"
+msgstr "页面：%s"
+
+#: resources/templates/parts/adjacent.php:22
+msgid "Previous episode"
+msgstr "上一期"
+
+#: resources/templates/parts/adjacent.php:22
+msgid "Previous post"
+msgstr "上一篇"
+
+#: resources/templates/parts/adjacent.php:23
+msgid "Next episode"
+msgstr "下一期"
+
+#: resources/templates/parts/adjacent.php:23
+msgid "Next post"
+msgstr "下一篇"
+
+#: resources/templates/parts/adjacent.php:26
+msgid "More"
+msgstr "更多"
+
+#: resources/templates/parts/empty.php:17
+msgid "Clear filters"
+msgstr "清除筛选"
+
+#: resources/templates/parts/pages-sidebar.php:33
+msgid "Pages"
+msgstr "页面"
+
+#: resources/templates/parts/pagination.php:19
+msgid "Pagination"
+msgstr "分页"
+
+#. translators: 1: episode number, 2: episode title.
+#: resources/templates/parts/play-button.php:28
+#, php-format
+msgid "Play EP.%1$s %2$s"
+msgstr "播放 EP.%1$s %2$s"
+
+#: resources/templates/parts/play-button.php:37
+#: resources/templates/parts/play-button.php:43
+msgid "Pause"
+msgstr "暂停"
+
+#: resources/templates/parts/play-button.php:42
+msgid "Resume"
+msgstr "继续收听"
+
+#: searchform.php:37
+msgid "Search episodes and posts"
+msgstr "搜索播客和博客"
+
+#: searchform.php:37
+msgid "Search posts"
+msgstr "搜索文章"
+
+#: resources/templates/parts/share.php:15
+msgid "Copy link"
+msgstr "复制链接"
+
+#: resources/templates/parts/tags.php:27
+#: resources/templates/parts/tags.php:33
+#: resources/templates/parts/tags.php:34
+msgid "Tags"
+msgstr "标签"
+
+#: resources/templates/parts/title-bar.php:33
+msgid "Sort"
+msgstr "排序"
+
+#: resources/templates/parts/title-bar.php:42
+msgid "View"
+msgstr "视图"
+
+#: resources/templates/parts/title-bar.php:43
+msgid "List view"
+msgstr "列表视图"
+
+#: resources/templates/parts/title-bar.php:44
+msgid "Grid view"
+msgstr "网格视图"
+
+#: resources/templates/single-ars_podcast.php:44
+msgid "Summary"
+msgstr "简介"
+
+#: resources/templates/single-ars_podcast.php:45
+msgid "Chapters"
+msgstr "章节"
+
+#: resources/templates/single-ars_podcast.php:46
+msgid "Transcript"
+msgstr "文字稿"
+
+#: resources/templates/single-ars_podcast.php:52
+#: resources/templates/single-ars_podcast.php:53
+msgid "More episodes"
+msgstr "更多节目"
+
+#. translators: %s: episode number.
+#: resources/templates/single-ars_podcast.php:70
+#, php-format
+msgid "EP.%s cover"
+msgstr "EP.%s 封面"
+
+#. translators: %s: play count.
+#: resources/templates/single-ars_podcast.php:80
+#, php-format
+msgid "%s play"
+msgid_plural "%s plays"
+msgstr[0] "%s 次播放"
+
+#. translators: %s: play count.
+#: resources/templates/single-ars_podcast.php:80
+#, php-format
+msgid "%s plays"
+msgstr "%s 次播放"
+
+#: resources/templates/single-ars_podcast.php:95
+msgid "Download audio"
+msgstr "下载音频"
+
+#: app/Widgets/PeopleWidget.php:61
+#: app/Widgets/PeopleWidget.php:69
+#: resources/templates/author.php:63
+#: resources/templates/single-ars_podcast.php:105
+msgid "Guests"
+msgstr "嘉宾"
+
+#: resources/templates/single-ars_podcast.php:119
+msgid "This episode has no summary yet."
+msgstr "本期暂无简介。"
+
+#: resources/templates/single-ars_podcast.php:127
+msgid "This is the newest episode"
+msgstr "这是最新一期"
+
+#: resources/templates/single-ars_podcast.php:127
+msgid "This is the first episode"
+msgstr "这是第一期"
+
+#: resources/templates/single.php:109
+msgid "This is the newest post"
+msgstr "这是最新一篇"
+
+#: resources/templates/single.php:109
+msgid "This is the first post"
+msgstr "这是第一篇"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr "表面"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border"
+msgstr "边框"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text"
+msgstr "文字"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr "小"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr "中"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr "大"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra large"
+msgstr "特大"
+
+#. Theme Name of the theme
+#: style.css
+msgid "ARS Haze"
+msgstr "ARS Haze"
+
+#: app/Setup/TemplateLoader.php:71
+msgid "About the show"
+msgstr "关于节目"
+
+#: resources/templates/single-ars_podcast.php:61
+msgid "No other episodes yet."
+msgstr "还没有其他节目。"
+
+#: resources/templates/single-ars_podcast.php:64
+msgid "No topics yet."
+msgstr "还没有栏目。"
+
+#: resources/templates/front/heading.php:22
+msgid "See all"
+msgstr "查看全部"
+
+#: app/Branding/Logo.php:43
+#: resources/templates/front/hero.php:74
+msgid "Play"
+msgstr "播放"
+
+#: resources/templates/parts/sidebar-start.php:20
+msgid "Open sidebar"
+msgstr "打开侧边栏"
+
+#: resources/templates/parts/sidebar-start.php:26
+msgid "Sidebar"
+msgstr "侧边栏"
+
+#: app/Widgets/EpisodeWidget.php:128
+#: app/Widgets/ExcerptWidget.php:97
+#: app/Widgets/PeopleWidget.php:58
+#: app/Widgets/TopicsWidget.php:83
+msgid "Title"
+msgstr "标题"
+
+#: app/Widgets/EpisodeWidget.php:129
+msgid "Episodes"
+msgstr "节目"
+
+#: app/Widgets/EpisodeWidget.php:130
+#: app/Widgets/HeroWidget.php:128
+#: app/Widgets/RailWidget.php:31
+msgid "Latest episodes"
+msgstr "最新节目"
+
+#: app/Widgets/EpisodeWidget.php:131
+msgid "Most played episodes"
+msgstr "最热门节目"
+
+#: app/Widgets/EpisodeWidget.php:132
+msgid "Specific episodes"
+msgstr "指定节目"
+
+#: app/Widgets/EpisodeWidget.php:134
+msgid "Number of episodes"
+msgstr "节目数量"
+
+#: app/Widgets/EpisodeWidget.php:141
+msgid "Pick the specific episodes"
+msgstr "选择指定节目"
+
+#: app/Widgets/HeroWidget.php:32
+msgid "ARS Haze: Banners"
+msgstr "ARS Haze：横幅"
+
+#: app/Widgets/HeroWidget.php:34
+msgid "A carousel of featured episodes, the latest episodes, or your own images."
+msgstr "精选节目、最新节目或自定义图片的轮播。"
+
+#: app/Widgets/HeroWidget.php:126
+#: app/Widgets/PeopleWidget.php:59
+msgid "Show"
+msgstr "显示"
+
+#: app/Widgets/HeroWidget.php:127
+msgid "Featured episodes (the latest three when none is featured)"
+msgstr "精选节目（没有精选时显示最新三期）"
+
+#: app/Widgets/HeroWidget.php:129
+msgid "Custom banners (image and link)"
+msgstr "自定义横幅（图片和链接）"
+
+#: app/Widgets/HeroWidget.php:131
+msgid "Number of latest episodes"
+msgstr "最新节目数量"
+
+#: app/Widgets/HeroWidget.php:134
+msgid "Custom banners"
+msgstr "自定义横幅"
+
+#: app/Widgets/HeroWidget.php:135
+msgid "Used when \"Show\" is set to \"Custom banners\". Slots without an image are skipped."
+msgstr "当“显示”设为“自定义横幅”时使用。没有图片的横幅会被跳过。"
+
+#. translators: %d: banner number.
+#: app/Widgets/HeroWidget.php:138
+#, php-format
+msgid "Banner %d"
+msgstr "横幅 %d"
+
+#: app/Widgets/HeroWidget.php:140
+msgid "Image URL"
+msgstr "图片地址"
+
+#: app/Widgets/HeroWidget.php:141
+msgid "Select image"
+msgstr "选择图片"
+
+#: app/Widgets/HeroWidget.php:143
+msgid "Link URL"
+msgstr "链接地址"
+
+#: app/Widgets/HeroWidget.php:144
+msgid "Alt text"
+msgstr "替代文本"
+
+#: app/Widgets/HomeArea.php:64
+msgid "Home Top"
+msgstr "首页顶部"
+
+#: app/Widgets/HomeArea.php:110
+msgid "Select banner image"
+msgstr "选择横幅图片"
+
+#: app/Widgets/HomeArea.php:110
+msgid "Use this image"
+msgstr "使用此图片"
+
+#: app/Widgets/ListWidget.php:18
+msgid "ARS Haze: Episode List"
+msgstr "ARS Haze：节目列表"
+
+#: app/Widgets/ListWidget.php:20
+msgid "Episodes one per row, with cover, title and a play button."
+msgstr "每行一期节目，带封面、标题和播放按钮。"
+
+#: app/Widgets/RailWidget.php:18
+msgid "ARS Haze: Episode Rail"
+msgstr "ARS Haze：横向节目滑动"
+
+#: app/Widgets/RailWidget.php:20
+msgid "Episode cards in a row that scrolls sideways."
+msgstr "可左右滑动的一行节目卡片。"
+
+#: app/Widgets/RailWidget.php:53
+msgid "Loop: the arrows wrap around at either end"
+msgstr "循环：箭头在两端首尾相接"
+
+#: resources/templates/layouts/header.php:45
+msgid "Day mode"
+msgstr "日间模式"
+
+#: resources/templates/layouts/header.php:45
+msgid "Follow system"
+msgstr "跟随系统"
+
+#. translators: %d: number of people not shown
+#: resources/templates/parts/people.php:52
+#, php-format
+msgid "%d more person"
+msgid_plural "%d more people"
+msgstr[0] "还有 %d 人"
+
+#: app/Branding/Logo.php:40
+msgid "Sound wave"
+msgstr "声波"
+
+#: app/Branding/Logo.php:41
+msgid "Ripple"
+msgstr "涟漪"
+
+#: app/Branding/Logo.php:42
+msgid "Microphone"
+msgstr "麦克风"
+
+#: app/Branding/Logo.php:44
+msgid "Headphones"
+msgstr "耳机"
+
+#: app/Branding/Logo.php:45
+msgid "Speech bubble"
+msgstr "对话气泡"
+
+#: app/Branding/Logo.php:46
+msgid "Vinyl"
+msgstr "黑胶唱片"
+
+#: app/Branding/Logo.php:47
+msgid "Broadcast"
+msgstr "广播"
+
+#: app/Branding/Logo.php:48
+msgid "Bloom"
+msgstr "花朵"
+
+#: app/Branding/Logo.php:49
+msgid "Spark"
+msgstr "星光"
+
+#: app/Branding/Logo.php:50
+msgid "Blocks"
+msgstr "积木"
+
+#: app/Customizer/Customizer.php:41
+msgid "Logo style"
+msgstr "Logo 样式"
+
+#: app/Customizer/Customizer.php:46
+msgid "Icon + site title"
+msgstr "图标 + 网站标题"
+
+#: app/Customizer/Customizer.php:47
+msgid "Uploaded image"
+msgstr "上传的图片"
+
+#: app/Customizer/Customizer.php:49
+msgid "With no image uploaded, the icon and site title are shown."
+msgstr "未上传图片时，显示图标和网站标题。"
+
+#: app/Customizer/Customizer.php:57
+msgid "Logo icon"
+msgstr "Logo 图标"
+
+#: resources/templates/layouts/header.php:43
+msgid "Search ( / )"
+msgstr "搜索（ / ）"
+
+#: resources/templates/comments/comment.php:31
+msgid "Edit"
+msgstr "编辑"
+
+#. translators: %s: episode number.
+#: app/Podcast/Episode.php:60
+#, php-format
+msgid "EP.%s"
+msgstr "EP.%s"
+
+#: app/Setup/TemplateLoader.php:70
+msgid "Landing page"
+msgstr "落地页"
+
+#: app/Setup/LandingSetup.php:109
+msgid "The landing page is now your homepage."
+msgstr "落地页已设为你的首页。"
+
+#: app/Setup/LandingSetup.php:111
+msgid "View site"
+msgstr "查看站点"
+
+#: app/Setup/LandingSetup.php:113
+msgid "Arrange its sections"
+msgstr "编排落地页板块"
+
+#: app/Setup/LandingSetup.php:120
+msgid "The landing page could not be created. Please try again, or set it up under Pages and Settings > Reading."
+msgstr "落地页创建失败。请重试，或者在“页面”和“设置 > 阅读”里手动设置。"
+
+#: app/Setup/LandingSetup.php:134
+msgid "Use the ARS Haze landing page as your homepage?"
+msgstr "要把 ARS Haze 的落地页设为首页吗？"
+
+#: app/Setup/LandingSetup.php:139
+msgid "This creates a page named “Home” with the Landing page template and sets it as the homepage under Settings > Reading. Your posts page stays as it is."
+msgstr "这会创建一个使用“落地页”模板、名为“首页”的页面，并在“设置 > 阅读”里把它设为主页。你现有的文章页保持不变。"
+
+#: app/Setup/LandingSetup.php:140
+msgid "This creates a page named “Home” with the Landing page template and a page named “Blog” for your posts, and sets them as the homepage and the posts page under Settings > Reading."
+msgstr "这会创建一个使用“落地页”模板、名为“首页”的页面，以及一个放文章的“博客”页面，并在“设置 > 阅读”里把它们分别设为主页和文章页。"
+
+#: app/Setup/LandingSetup.php:145
+msgid "Create and set as homepage"
+msgstr "创建并设为首页"
+
+#: app/Setup/LandingSetup.php:146
+msgid "No, thanks"
+msgstr "不用了"
+
+#: app/Setup/LandingSetup.php:228
+msgid "Sorry, you are not allowed to do that."
+msgstr "抱歉，你没有权限执行此操作。"
+
+#. Description of the theme
+#: style.css
+msgid "A light, airy podcast theme: clear white pages with a soft blue, pink and mint haze in the corners, floating rounded cards, frosted pills and black round buttons, plus a matching night mode. With the A Ripple Song plugin it becomes a podcast site (featured episodes, episode archive, topics, chapters, transcript, a site-wide player); without it, it is a plain blog theme."
+msgstr "一款轻盈通透的播客主题：干净的白色页面，四角晕着淡淡的蓝、粉、薄荷色雾气，配上悬浮的圆角卡片、磨砂胶囊和黑色圆形按钮，并带有配套的夜间模式。搭配 A Ripple Song 插件即可成为播客站点（精选节目、节目归档、栏目、章节、文字稿、全站播放器）；单独使用时是一款普通的博客主题。"
+
+#: app/Branding/Logo.php:39
+msgid "Podcast disc"
+msgstr "播客圆标"
+
+#: app/Widgets/EpisodeWidget.php:81
+msgid "Popular episodes"
+msgstr "热门节目"
+
+#: app/Widgets/EpisodeWidget.php:82
+msgid "Picked episodes"
+msgstr "精选节目"
+
+#: app/Widgets/EpisodeWidget.php:135
+msgid "Skip this many episodes first"
+msgstr "先跳过几期节目"
+
+#: app/Widgets/EpisodeWidget.php:142
+msgid "Used when \"Episodes\" is set to \"Specific episodes\". They show in the order the list below has, and the numbers above are ignored."
+msgstr "当「节目」设为「指定节目」时使用。按下方列表的顺序显示，上面的数量设置不起作用。"
+
+#: app/Widgets/ExcerptWidget.php:27
+msgid "ARS Haze: Transcript Excerpt"
+msgstr "ARS Haze：文字稿节选"
+
+#: app/Widgets/ExcerptWidget.php:29
+msgid "The first lines of the newest episode that has a transcript; the current line lights up during playback."
+msgstr "最近一期有文字稿的节目的开头几句，播放时会点亮当前这一句。"
+
+#: app/Widgets/ExcerptWidget.php:52
+#: app/Widgets/ExcerptWidget.php:97
+msgid "From this episode"
+msgstr "本期节选"
+
+#: app/Widgets/ExcerptWidget.php:98
+msgid "Number of lines"
+msgstr "显示几句"
+
+#: app/Widgets/GridWidget.php:18
+msgid "ARS Haze: Episode Grid"
+msgstr "ARS Haze：节目网格"
+
+#: app/Widgets/GridWidget.php:20
+msgid "Square covers with a play button, four in a row."
+msgstr "带播放按钮的方形封面，一行四个。"
+
+#: app/Widgets/GridWidget.php:31
+msgid "Past episodes"
+msgstr "往期节目"
+
+#: app/Widgets/HomeArea.php:65
+msgid "The top of the Landing page template. Leave it empty to show the banners, latest episodes, topics, hosts, recent episodes, a transcript excerpt and past episodes."
+msgstr "落地页模板的顶部区域。留空时依次显示轮播、最新节目、栏目、主播、最近更新、文字稿节选和往期节目。"
+
+#: app/Widgets/ListWidget.php:31
+msgid "Recently updated"
+msgstr "最近更新"
+
+#: app/Widgets/PeopleWidget.php:21
+msgid "ARS Haze: Hosts or Guests"
+msgstr "ARS Haze：主播或嘉宾"
+
+#: app/Widgets/PeopleWidget.php:23
+msgid "A card per host or guest, with avatar, name and a line about them."
+msgstr "每位主播或嘉宾一张卡片，显示头像、名字和一句简介。"
+
+#: app/Widgets/TopicsWidget.php:21
+msgid "ARS Haze: Topics"
+msgstr "ARS Haze：栏目"
+
+#: app/Widgets/TopicsWidget.php:23
+msgid "Cards of the most used episode categories, or blog categories on a site without episodes."
+msgstr "节目最多的几个栏目的卡片；没有节目的站点显示文章分类。"
+
+#: app/Widgets/TopicsWidget.php:84
+msgid "Number of topics"
+msgstr "显示几个栏目"
+
+#. translators: %s: episode title.
+#: resources/templates/cards/episode.php:23
+#, php-format
+msgid "Download %s"
+msgstr "下载 %s"
+
+#: resources/templates/front/posts.php:19
+msgid "Recent posts"
+msgstr "最新文章"
+
+#: resources/templates/front/subscribe.php:19
+msgid "Add the feed to your reader and every new post arrives by itself."
+msgstr "把订阅地址加到你的阅读器，新文章会自动送达。"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Card"
+msgstr "卡片"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ink"
+msgstr "墨黑"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Coral"
+msgstr "珊瑚红"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Sky"
+msgstr "天蓝"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr "Inter"
+
+#. translators: %s: release schedule, e.g. "Every Thu 21:00".
+#: resources/templates/front/subscribe.php:16
+msgid "Subscribe to the blog"
+msgstr "订阅博客"

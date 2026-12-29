@@ -1,0 +1,263 @@
+/*
+ * Haze front-end styles: Tailwind CSS 4 + daisyUI 5 → public/dist/theme.css (`npm run build:css`).
+ * Classes are collected from the PHP templates and classes and from app.js.
+ *
+ * An airy, iOS-like look: blue / pink / mint mist drifting over white, white floating cards with large
+ * radii and soft shadows, frosted pills, black round play buttons, dimensional topic icons and covers of
+ * concentric circles; the night mode is near-black with dimmed mist. The site-wide player belongs to the
+ * A Ripple Song plugin and is not styled here.
+ */
+@import "tailwindcss" source(none);
+@source "../../templates";
+@source "../../../app";
+@source "../js";
+@source "../../../searchform.php";
+
+/* The two themes are plain CSS variables in themes.css, as in the prototype. */
+@plugin "daisyui" {
+  themes: false;
+}
+
+@import "./themes.css";
+@import "./content.css";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans SC", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, monospace;
+}
+
+[x-cloak] { display: none !important; }
+html { scroll-padding-top: 6rem; background: var(--page); }
+body { -webkit-font-smoothing: antialiased; letter-spacing: -0.005em; overflow-x: clip; overflow-wrap: break-word; }
+/* The mist: three soft color clouds fixed to the corners of the viewport. A fixed layer instead of
+   background-attachment: fixed, which iOS Safari does not support and which repaints on every scroll. */
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background-color: var(--page);
+  background-image:
+    radial-gradient(46rem 34rem at 100% 0%, var(--haze-1), transparent 70%),
+    radial-gradient(42rem 36rem at 0% 55%, var(--haze-2), transparent 70%),
+    radial-gradient(46rem 32rem at 100% 100%, var(--haze-3), transparent 70%);
+}
+::selection { background: var(--color-secondary); color: var(--color-secondary-content); }
+
+/* Headlines: medium weight, tight tracking */
+.display { font-weight: 500; letter-spacing: -0.03em; }
+
+/* ---------- Logo ---------- */
+/* Site mark: a black disc with the podcast icon (white at night) */
+.mark { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; flex: none; border-radius: 9999px; background: var(--color-primary); color: var(--color-primary-content); }
+.mark svg { width: 1.25rem; height: 1.25rem; }
+/* Logo icons (Branding\Logo, resources/assets/logos): flat shapes colored by class, so night mode recolors them. */
+.logo-icon { width: 2rem; height: 2rem; flex: none; transition: transform 0.4s cubic-bezier(0.2, 0.7, 0.2, 1); }
+a:hover > .logo-icon { transform: scale(1.06); }
+.logo-icon .lp { fill: var(--color-primary); }
+.logo-icon .ls { fill: var(--color-secondary); }
+.logo-icon .la { fill: var(--color-accent); }
+.logo-icon .lw { fill: var(--color-warning); }
+.logo-icon .lc { fill: var(--color-base-content); }
+.logo-icon .lb { fill: var(--color-base-100); }
+.logo-icon .lp-s { stroke: var(--color-primary); }
+.logo-icon .ls-s { stroke: var(--color-secondary); }
+.logo-icon .la-s { stroke: var(--color-accent); }
+.logo-icon .lb-s { stroke: var(--color-base-100); }
+
+/* ---------- Header ---------- */
+/* The bar itself is clear; once the page scrolls, a frosted veil that fades out downwards keeps it readable. */
+.topbar::before {
+  content: ""; position: absolute; inset: 0 0 -1rem; z-index: -1; pointer-events: none; opacity: 0; transition: opacity 0.25s;
+  background: linear-gradient(var(--page) 35%, transparent);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  mask-image: linear-gradient(#000 60%, transparent); -webkit-mask-image: linear-gradient(#000 60%, transparent);
+}
+.topbar.is-stuck::before { opacity: 0.94; }
+
+/* In the utilities layer: daisyUI declares utilities first, so a components layer would come later and beat the utility classes */
+@layer utilities {
+  .mute { color: var(--mute); }
+
+  /* White card with a large radius */
+  .tile { background: var(--color-base-100); border-radius: 1.75rem; box-shadow: var(--tile-shadow); }
+  /* Blue to pink wash on a feature card: banners, the subscribe block, the about page */
+  .wash { background: linear-gradient(to bottom right in oklab, color-mix(in oklab, var(--color-accent) 20%, var(--color-base-100)), var(--color-base-100), color-mix(in oklab, var(--color-secondary) 20%, var(--color-base-100))); }
+  /* Frosted glass (header pill, badges) */
+  .glass { background: var(--glass); backdrop-filter: blur(20px) saturate(1.5); -webkit-backdrop-filter: blur(20px) saturate(1.5); }
+  .shadow-soft { box-shadow: var(--tile-shadow); }
+  /* A missing item: a dashed outline instead of a card */
+  .slot-empty { border: 2px dashed color-mix(in oklab, var(--color-base-content) 20%, transparent); border-radius: 1.75rem; }
+
+  /* Solid black button (white at night) */
+  .btn-ink {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+    background: var(--color-primary); color: var(--color-primary-content); font-weight: 500; cursor: pointer;
+    transition: transform 0.15s, opacity 0.15s;
+  }
+  .btn-ink:hover { opacity: 0.86; }
+  .btn-ink:active { transform: scale(0.95); }
+  /* White floating button */
+  .btn-soft {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+    background: var(--color-base-100); color: var(--color-base-content); box-shadow: var(--tile-shadow); font-weight: 500; cursor: pointer;
+    transition: transform 0.15s, background-color 0.15s;
+  }
+  .btn-soft:hover { background: var(--color-base-200); }
+  .btn-soft:active { transform: scale(0.95); }
+  .btn-soft:disabled { opacity: 0.4; pointer-events: none; }
+  /* Light gray round button (icons of an action pill) */
+  .btn-gray {
+    display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
+    background: var(--color-base-200); color: var(--color-base-content); transition: background-color 0.15s, color 0.15s;
+  }
+  .btn-gray:hover { background: var(--color-base-300); }
+
+  /* Pill link: filters, footer menu, profile links */
+  .chip {
+    display: inline-flex; align-items: center; gap: 0.4rem; height: 2.5rem; padding: 0 1.1rem; flex: none;
+    border-radius: 9999px; background: var(--color-base-200); font-size: 0.875rem; white-space: nowrap;
+    transition: background-color 0.15s, color 0.15s;
+  }
+  .chip:hover { background: var(--color-base-300); }
+  .chip.is-on { background: var(--color-primary); color: var(--color-primary-content); }
+
+  /* Frosted pill on covers: ▶ 14:12 */
+  .pill { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.25rem 0.9rem 0.25rem 0.25rem; border-radius: 9999px; background: var(--glass); color: var(--color-base-content); font-size: 0.75rem; font-weight: 500; backdrop-filter: blur(12px) saturate(1.4); -webkit-backdrop-filter: blur(12px) saturate(1.4); box-shadow: var(--tile-shadow); }
+
+  /* Comment pages (the_comments_pagination): round buttons like parts/pagination.php. */
+  .comments-pagination .nav-links { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.5rem; margin-top: 1.5rem; }
+  .comments-pagination .page-numbers {
+    display: inline-flex; align-items: center; justify-content: center; min-width: 2.75rem; height: 2.75rem; padding: 0 1rem;
+    border-radius: 9999px; background: var(--color-base-100); box-shadow: var(--tile-shadow); font-size: 0.875rem; font-weight: 500;
+    transition: background-color 0.15s;
+  }
+  .comments-pagination a.page-numbers:hover { background: var(--color-base-200); }
+  .comments-pagination .page-numbers.current { background: var(--color-primary); color: var(--color-primary-content); }
+  .comments-pagination .page-numbers.dots { box-shadow: none; background: none; }
+}
+
+/* Light gray rounded field */
+.field { height: 3rem; width: 100%; border: 0; border-radius: 1rem; background: var(--color-base-200); padding: 0 1.1rem; outline: none; transition: box-shadow 0.15s; }
+textarea.field { height: auto; padding: 0.8rem 1.1rem; }
+.field:focus { box-shadow: 0 0 0 2px var(--color-primary); }
+
+/* List title bar: on small screens a title card with the sort / view tools below it, outside the card; from sm up one card. */
+.haze-title-bar-head { display: flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 4.5rem; padding: 0.75rem; background: var(--color-base-100); border-radius: 1.75rem; box-shadow: var(--tile-shadow); }
+.haze-title-bar-head h1 { min-width: 0; }
+.haze-title-bar-tools { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin-top: 0.75rem; }
+.haze-title-bar-tool { background: var(--color-base-100); }
+@media (min-width: 640px) {
+  .haze-title-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; min-height: 4.5rem; padding: 0.75rem; background: var(--color-base-100); border-radius: 1.75rem; box-shadow: var(--tile-shadow); }
+  .haze-title-bar-head { display: contents; }
+  .haze-title-bar-head h1 { flex: 1 1 14rem; }
+  .haze-title-bar-tools { display: contents; }
+  .haze-title-bar-tool { background: var(--color-base-200); }
+}
+
+/* "Now playing" equalizer bars */
+.eq { display: inline-flex; align-items: flex-end; gap: 2px; height: 1.1rem; }
+.eq i { width: 3px; border-radius: 2px; background: currentColor; animation: eq 0.9s ease-in-out infinite; transform-origin: bottom; }
+.eq i:nth-child(1) { height: 40%; animation-delay: -0.2s; }
+.eq i:nth-child(2) { height: 100%; animation-delay: -0.5s; }
+.eq i:nth-child(3) { height: 65%; animation-delay: -0.8s; }
+@keyframes eq { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
+
+/* Horizontally scrolling card rail; the padding leaves room for the card shadows */
+.rail { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 1rem; scrollbar-width: none; margin-inline: -1rem; padding: 0.5rem 1rem 1.5rem; mask-image: linear-gradient(90deg, transparent, #000 1rem, #000 calc(100% - 1rem), transparent); }
+.rail::-webkit-scrollbar { display: none; }
+.rail > * { scroll-snap-align: start; }
+
+/* ---------- swup transition: fade in and rise ---------- */
+/* The old page only dims while the next one loads (never to blank, which flashed the page background);
+   the new page then rises from that state. The min-height keeps the footer from jumping. */
+.transition-rise { min-height: 70vh; transition: opacity 0.3s ease, transform 0.35s ease, filter 0.3s ease; }
+html.is-animating .transition-rise { opacity: 0.35; transform: translateY(10px); filter: blur(4px); }
+html.is-leaving .transition-rise { transition-duration: 0.18s; transition-timing-function: ease-out; }
+.swup-progress { position: fixed; inset: 0 auto auto 0; z-index: 99999; height: 3px; width: 0; opacity: 0; border-radius: 0 3px 3px 0; background: linear-gradient(90deg, var(--color-accent), var(--color-secondary)); transition: width 0.4s ease, opacity 0.2s; }
+html.is-changing .swup-progress { width: 80%; opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .transition-rise, .btn-ink, .btn-soft, .logo-icon { transition: none; }
+  html.is-animating .transition-rise { transform: none; filter: none; }
+  .eq i { animation: none; }
+}
+
+/* ---------- WordPress ---------- */
+body.admin-bar .topbar { top: var(--wp-admin--admin-bar--height, 32px); }
+@media (max-width: 600px) { body.admin-bar .topbar { top: 0; } }
+/* Leave room for the plugin's player bar under the footer card. */
+body.has-ars-player { padding-bottom: 0 !important; }
+body.has-ars-player .site-footer { padding-bottom: calc(var(--ars-player-height, 0px) + 2.5rem); }
+
+/*
+ * Play buttons are [data-ars-play] buttons; the plugin's player sets data-ars-state = idle | paused | playing.
+ * .haze-when-playing / .haze-when-idle swap icons and labels inside a button, or inside any .haze-item
+ * holding one (a card, a row, a hero slide); .haze-row turns gray while its episode is in the player.
+ */
+[data-ars-play] .haze-when-playing,
+.haze-item .haze-when-playing { display: none; }
+[data-ars-play][data-ars-state="playing"] .haze-when-playing,
+.haze-item:has([data-ars-state="playing"]) .haze-when-playing { display: inline-flex; }
+[data-ars-play][data-ars-state="playing"] .haze-when-idle,
+.haze-item:has([data-ars-state="playing"]) .haze-when-idle { display: none; }
+.haze-item .eq { display: none; }
+.haze-item:has([data-ars-state="playing"]) .eq { display: inline-flex; }
+/* Playing indicator over an episode row's cover: white bars on a dark veil. */
+.haze-eq-cover { display: none; }
+.haze-item:has([data-ars-state="playing"]) .haze-eq-cover { display: grid; }
+.haze-item:has([data-ars-state="playing"]) .haze-live-dot { animation: haze-pulse 2s ease-in-out infinite; }
+@keyframes haze-pulse { 50% { opacity: 0.4; } }
+.haze-row:has([data-ars-state="playing"], [data-ars-state="paused"]) { background: var(--color-base-200); }
+
+/* Favorite button: the plugin toggles aria-pressed. */
+[data-ars-fav][aria-pressed="true"] { color: var(--color-secondary); }
+[data-ars-fav][aria-pressed="true"] svg { fill: currentColor; }
+
+/* Archive lists: list or grid view (listView in app.js); both are printed, CSS shows one. */
+[data-view="list"] .haze-view-grid,
+[data-view="grid"] .haze-view-list { display: none; }
+
+/* Custom logo. */
+.custom-logo-link { display: flex; flex-shrink: 0; }
+.custom-logo { width: auto; height: auto; max-width: 200px; max-height: 3rem; object-fit: contain; }
+
+/* Comments. */
+.comment-list .children { margin-top: 0.75rem; display: grid; gap: 0.75rem; }
+/* Replies line up with the text of the comment they answer (avatar + gap); deeper levels stay put. */
+.comment-list > li > .children { margin-left: 3.25rem; }
+.comment-list .children > li { border-radius: 1rem; background: var(--color-base-200); padding: 0.75rem; }
+.comment-reply-title small a { font-size: 0.875rem; text-decoration: underline; }
+.comment-form .required { color: var(--color-error); }
+/* HTML allowed in comments: lists, quotes and code keep their meaning; long code scrolls. */
+.comment-content > * + * { margin-top: 0.5rem; }
+.comment-content ul { list-style: disc; padding-left: 1.25rem; }
+.comment-content ol { list-style: decimal; padding-left: 1.25rem; }
+.comment-content blockquote { border-left: 3px solid var(--color-base-300); padding: 0.25rem 0 0.25rem 0.85rem; }
+.comment-content a { text-decoration: underline; text-decoration-color: var(--color-secondary); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.comment-content code { font-family: var(--font-mono); font-size: 0.9em; }
+.comment-content pre { overflow-x: auto; padding: 0.75rem 1rem; border-radius: 0.75rem; background: var(--color-base-200); font-family: var(--font-mono); font-size: 0.85rem; }
+
+/* Screen-reader text used by WordPress markup. */
+.screen-reader-text { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(1px, 1px, 1px, 1px); white-space: nowrap; }
+
+/* Core and plugin widgets added to the Home Top area: a card with readable lists (the theme's own widgets style themselves). */
+.ars-haze-home-top > .widget:not([class*="ars-haze-"]) {
+  background: var(--color-base-100); border-radius: 1.75rem; box-shadow: var(--tile-shadow); padding: 1.5rem; overflow-wrap: anywhere;
+
+  @media (min-width: 640px) { padding: 2rem; }
+  & :is(ul, ol) { display: grid; gap: 0.4rem; }
+  & :is(ul, ol) :is(ul, ol) { margin-top: 0.4rem; margin-left: 0.25rem; padding-left: 1rem; border-left: 1px solid var(--line); }
+  & a:hover { text-decoration: underline; }
+  & :is(.post-date, .rss-date) { margin-left: 0.5rem; font-size: 0.8rem; color: var(--mute); }
+  & :is(.textwidget, .custom-html-widget) > * + * { margin-top: 0.75em; }
+  & :is(.textwidget, .custom-html-widget) ul { list-style: disc; padding-left: 1.25rem; }
+  & :is(.textwidget, .custom-html-widget) ol { list-style: decimal; padding-left: 1.25rem; }
+  & :is(.textwidget, .custom-html-widget) a { text-decoration: underline; }
+  & blockquote { padding: 1rem 1.25rem; background: var(--color-base-200); border-radius: 1.25rem; }
+  & select { height: 3rem; max-width: 100%; padding: 0 1rem; border: 0; border-radius: 1rem; background: var(--color-base-200); }
+}
+.ars-haze-home-top .tagcloud { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.75rem; }
+.ars-haze-home-top .wp-calendar-table { width: 100%; max-width: 24rem; border-collapse: collapse; text-align: center; }
+.ars-haze-home-top .wp-calendar-table caption { margin-bottom: 0.5rem; text-align: left; font-weight: 600; }
+.ars-haze-home-top .wp-calendar-table :is(th, td) { padding: 0.35rem 0; }
+.ars-haze-home-top .wp-calendar-table th { font-size: 0.8rem; color: var(--mute); }
+.ars-haze-home-top .wp-calendar-table td a { font-weight: 600; text-decoration: underline; }
+.ars-haze-home-top .wp-calendar-nav { display: flex; justify-content: space-between; max-width: 24rem; margin-top: 0.5rem; }
