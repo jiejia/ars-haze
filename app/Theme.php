@@ -24,7 +24,7 @@ class Theme
 
     public const NAME = 'Haze';
 
-    public const VERSION = '0.1.0';
+    public const VERSION = '0.5.0';
 
     public const DIR = ARS_HAZE_DIR;
 
